@@ -1,9 +1,19 @@
-### 7월
+### 8월
 
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| |1|2|3|4|5|6|
-|7|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-8%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">8|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-9%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-10%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">10</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-11%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-12%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">12</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-13%EC%9D%BC-%ED%86%A0%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">13</a>|
-|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-14%EC%9D%BC-%EC%9D%BC%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">14</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-15%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">15</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-16%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">16</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-17%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">17</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-18%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">18</a>|<a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-19%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">19</a>|20|
-|21|22|23|24|25|26|27|
-|28|29|30|31|
+| ||||1|2|3|
+|4|<a href="">5|<a href="">6</a>|<a href="">7</a>|<a href="">8</a>|<a href="">9</a>|<a href="">10</a>|
+|<a href="">11</a>|<a href="">12</a>|<a href="">13</a>|<a href="">14</a>|<a href="">15</a>|<a href="">16</a>|17|
+|18|19|20|21|22|23|24|
+|25|26|27|28|29|30|31|
+
+### 9월
+
+|일|월|화|수|목|금|토|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|1|2|3|4|5|6|7|
+|8|<a href="">9|<a href="">10</a>|<a href="">11</a>|<a href="">12</a>|<a href="">13</a>|<a href="">14</a>|
+|<a href="">15</a>|<a href="">16</a>|<a href="">17</a>|<a href="">18</a>|<a href="">19</a>|<a href="">20</a>|21|
+|22|23|24|25|26|27|28|
+|29|30||||||
