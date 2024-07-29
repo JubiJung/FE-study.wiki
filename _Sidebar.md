@@ -1,5 +1,5 @@
 ## Home
 ## ✍Progress
 ## 🤝Rules
-<a href="">commit convention</a>
+<a style="font-style" href="https://github.com/JubiJung/FE-study/wiki/Commit-Convention">Commit Convention</a>
 
